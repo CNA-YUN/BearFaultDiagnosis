@@ -1,0 +1,2 @@
+# BearFaultDiagnosis
+面向设备故障诊断的时域信号鲁棒分类方法研究与实现
