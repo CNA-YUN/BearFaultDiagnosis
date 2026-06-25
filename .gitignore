@@ -4,3 +4,7 @@
 *.ptx
 *.cubin
 *.fatbin
+csv/
+MYCWRU/
+*.h5
+*.bin
